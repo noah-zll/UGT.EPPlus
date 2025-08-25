@@ -1,0 +1,20 @@
+{
+  "name": "cn.ugt.epplus",
+  "displayName": "UGT.EPPlus",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "category": "UGT",
+  "description": "UGT EPPlus",
+  "author": {
+    "name": "Noah",
+    "url": "https://github.com/noah-zll/UGT.EPPlus"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noah-zll/UGT.EPPlus"
+  },
+  "relatedPackages": {},
+  "dependencies": {},
+  "publishConfig": {}
+}
